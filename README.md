@@ -40,3 +40,14 @@ La diferencia entre los dos está en una bandera de compilación:
 
 Cuando termine el Adviento, este repositorio se puede borrar sin tocar nada del
 calendario principal.
+
+## Cómo actualizarlo
+
+Desde el repositorio principal:
+
+```bash
+node scripts/sync-preview.mjs <carpeta-de-este-repo>
+```
+
+Copia el código, lo sube aquí y GitHub Actions vuelve a publicar la vista de
+prueba.
